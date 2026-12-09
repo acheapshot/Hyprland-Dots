@@ -19,6 +19,10 @@
   - The pattern is now `steam_app_\\d+`
   - `no_blur` and `fullscreen = 0` now apply to Steam games
 
+## Removed:
+
+- Night light button from the `RIGHT-EastWing-Dank` Waybar layout
+
 ---
 
 ## v2.3.28.3
