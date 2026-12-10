@@ -4,6 +4,9 @@
 
 ## Fixed:
 
+- Mouse cursor hides again after 2 seconds of inactivity
+  - `lua/settings.lua` sets `inactive_timeout = 0`, which disables it
+  - `user_settings.lua` now overrides it with `2`
 - CoolerControl no longer opens at login or when leaving game mode
   - The UI has no start-minimized flag
   - It is removed from `user_startup.lua`

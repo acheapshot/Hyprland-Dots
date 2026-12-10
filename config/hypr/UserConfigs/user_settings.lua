@@ -68,6 +68,7 @@ hl.config({
 hl.config({
   cursor = {
     no_warps = false,
+    inactive_timeout = 2, -- hide after 2s idle (lua/settings.lua default is 0)
   },
 })
 
